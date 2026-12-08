@@ -14,7 +14,11 @@ The first Open Financial AI Initiative symposium will bring together researchers
 | Acceptance notifications | **June 10, 2027** |
 | Symposium | **July 10, 2027** |
 
-**Submissions are not open yet.** We plan to use OpenReview, subject to venue approval. We will post the submission link, deadline time zone, and program details here when available.
+**Review:** Submissions will be reviewed double-blind. Authors should remove identifying information from their manuscripts, and reviewer identities will not be disclosed to authors during review.
+
+**Time zone:** All dates and times are given in UTC+8 (Beijing time). The exact submission cutoff time will be confirmed before submissions open.
+
+**Submissions are not open yet.** We plan to use OpenReview, subject to venue approval. We will post the submission link and program details here when available.
 
 ## 2. Open-source projects
 
