@@ -4,6 +4,8 @@ An independent, open research initiative for trustworthy AI in finance. Our ques
 
 [Submit a case or research question](https://github.com/Open-Financial-AI-Initiative/.github/issues/new/choose) · [Read the contributor guide](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/CONTRIBUTING.md)
 
+[Community charter and member levels](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/CHARTER.md) · [Engineering, Research, Standards and Community](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/WORKSTREAMS.md)
+
 ## What we work on
 
 | Research area | What we want to make testable |
