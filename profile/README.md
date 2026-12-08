@@ -6,19 +6,27 @@ An open community for people who study and build AI for finance.
 
 ### OFAI 2027 Research Symposium
 
-The first Open Financial AI Initiative symposium will bring together researchers and practitioners working on AI and finance.
+**July 10, 2027 · Online**
+
+The inaugural symposium of the independent Open Financial AI Initiative brings together researchers and practitioners working on AI and finance. It welcomes theoretical, empirical, and systems research.
+
+**Research scope:** Financial machine learning and asset pricing; financial language models, agents, and document analysis; credit, fraud, and systemic risk; AI for accounting, audit, compliance, and sustainability disclosures; and rigorous evaluation and reproducibility in financial AI.
 
 | Milestone | Date |
 | --- | --- |
-| Submission deadline | **March 2, 2027 at 00:00 (UTC+8)**, at the end of March 1 |
+| Paper submission deadline | **March 2, 2027 at 00:00 (UTC+8)**, at the end of March 1 |
 | Acceptance notifications | **June 10, 2027** |
-| Symposium | **July 10, 2027** |
+| Online symposium | **July 10, 2027** |
 
-**Review:** Submissions will be reviewed double-blind. Authors should remove identifying information from their manuscripts, and reviewer identities will not be disclosed to authors during review.
+**Time zone:** UTC+8 (Beijing time). Detailed session times will be posted separately.
 
-**Time zone:** All dates and times are given in UTC+8 (Beijing time).
+**How to submit:** Submissions are not open. We have requested OpenReview hosting and will post the official submission link and opening date here once confirmed. Do not submit papers through GitHub.
 
-**Submissions are not open yet.** We plan to use OpenReview, subject to venue approval. We will post the submission link and program details here when available.
+**Peer review:** The symposium uses double-blind peer review. Authors must remove identifying information from manuscripts. Reviewer identities will not be disclosed to authors during review, and reviewers should not seek to identify authors.
+
+**Technical Program Committee:** Members review submissions in their areas of expertise. The expected load is two or three papers, adjusted for the number of submissions and each member’s availability. Input on review criteria and the program is optional. Invitations are in progress; individual participation does not imply institutional endorsement.
+
+**Organizer:** Siqi Wang, founder of the Open Financial AI Initiative and organizer of the OFAI 2027 Research Symposium. For general conference questions, use the [OFAI GitHub issue tracker](https://github.com/Open-Financial-AI-Initiative/.github/issues). Do not post manuscripts, confidential review material, or personal information there.
 
 ## 2. Open-source projects
 
