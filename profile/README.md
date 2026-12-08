@@ -1,22 +1,17 @@
-# Open Financial AI Initiative
+# Open Financial AI Initiative (OFAI)
 
-We test whether AI can explain where its financial numbers came from and when those numbers are safe to compare.
+An open community for people who study and build AI for finance.
 
-**New here? [Try the 10-minute case](https://github.com/Open-Financial-AI-Initiative/.github/issues/1).** No installation, account with OFAI, or API key required.
+## 1. Academic meetings
 
-[Report an evidence gap or propose a study](https://github.com/Open-Financial-AI-Initiative/.github/issues/new/choose) · [Contributor guide](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/CONTRIBUTING.md)
+We are organizing a recurring series of online research talks and workshops on AI and finance. Bring a paper, a work in progress, or a question for discussion. Our first date is not yet announced.
 
-## What we do
+[Propose a talk or topic](https://github.com/Open-Financial-AI-Initiative/.github/issues/new/choose)
 
-| Group | What it does |
-| --- | --- |
-| Engineering | Builds small tools for checking financial evidence. |
-| Research | Measures what works, what fails, and when a system should ask for human review. |
-| Standards | Defines the information a financial claim needs so someone else can check it. |
-| Community | Helps new contributors run a check and share what they found. |
+## 2. Open-source projects
 
-Our first case asks whether an AI system can compare revenue fairly after a company spins off a business. A useful contribution can be as small as spotting which two figures are comparable or explaining which piece of evidence is missing. Public sources from any market or language are welcome; please include a short English summary.
+Help maintain [FinRisk](https://github.com/siqiwang0712-commits/financial-risk-agent), an open-source tool for analyzing financial risk. You can report a bug, improve the docs, or propose a fix in its existing repository.
 
-[Community charter and member levels](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/CHARTER.md) · [Workstreams and pilot details](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/WORKSTREAMS.md)
+Have an idea for a different financial AI project? [Propose it here](https://github.com/Open-Financial-AI-Initiative/.github/issues/new/choose) and tell us what you want to build and what help you need.
 
-*OFAI is an early-stage research community. Its work is for research and education, not investment advice.*
+[Community charter](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/CHARTER.md) · [Contributor guide](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/CONTRIBUTING.md) · [Workstreams and pilot](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/WORKSTREAMS.md)
