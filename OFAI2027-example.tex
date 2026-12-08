@@ -1,0 +1,75 @@
+% OFAI 2027 original LaTeX example. Compile twice with: pdflatex OFAI2027-example.tex
+\documentclass[10pt,letterpaper,twocolumn]{article}
+\usepackage[letterpaper,left=1in,right=1in,top=1in,bottom=0.95in]{geometry}
+\usepackage{microtype,amsmath,booktabs}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hidelinks,pdfauthor={},pdftitle={Verifying Evidence in Financial Document Answers}]{hyperref}
+\setlength{\columnsep}{0.25in}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\begin{document}
+\twocolumn[
+\begin{@twocolumnfalse}
+\begin{center}
+{\Large\bfseries Verifying Evidence in Financial Document Answers\par}
+\vspace{6pt}
+{\normalsize Anonymous submission\par}
+\vspace{4pt}
+{\small OFAI 2027 Research Symposium -- Formatting example\par}
+\end{center}
+\vspace{3pt}
+\end{@twocolumnfalse}
+]
+
+\section*{Abstract}
+An answer about a financial filing can be numerically plausible while citing the wrong reporting period. This example compares ordinary answer checking with a check that also verifies the source and reporting period. We use mock documents and synthetic counts to demonstrate how to report the evaluation. The figures are illustrative, not experimental findings.
+
+\section{Introduction}
+A question about quarterly revenue requires the correct number, unit, and reporting period. We frame the task as verifying all three against a source passage or table, rather than grading the answer string alone.
+
+\section{Background}
+SEC filing records provide a natural document structure for this problem \citep{sec-edgar}. The examples here use fictional filings; no real issuer or market outcome is analyzed.
+
+\section{Method}
+For a question \(q\), the system predicts an answer \(a\) and cites evidence \(e\). The evaluator records a pass when the value, unit, and reporting period agree with the target and are supported by \(e\). Let \(V\), \(U\), and \(P\) be indicators for those three checks. Then
+\begin{equation}
+  S(q,a,e)=V(q,a,e)\,U(q,a,e)\,P(q,a,e).
+\end{equation}
+Each condition can be logged separately so readers can diagnose disagreements.
+
+\section{Evaluation}
+Table~\ref{tab:toy} shows how to present a comparison on the same 100 mock questions. In a real submission, describe the split, baseline settings, and uncertainty analysis. Include enough detail in the main paper to make the comparison understandable without the appendix.
+
+\begin{table}[h]
+\centering
+\caption{Illustrative counts on 100 synthetic questions. These are not measured results.}
+\label{tab:toy}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Method & Correct answer & Full check \\
+\midrule
+Answer only & 84 & 65 \\
+With evidence & 82 & 74 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limitations}
+This toy comparison says nothing about performance on live filings. A real evaluation should test revised filings, differing fiscal calendars, and rows with similar labels. It should also state when the available evidence is insufficient to verify a claim.
+
+\section{Conclusion}
+This example illustrates how to define a checkable task, specify the evaluation, and report what the evidence does and does not support.
+
+\begin{thebibliography}{1}
+\bibitem[SEC(n.d.)]{sec-edgar} U.S. Securities and Exchange Commission.
+\newblock Search filings.
+\newblock \url{https://www.sec.gov/search-filings}.
+\end{thebibliography}
+
+\clearpage
+\appendix
+\section{Reproducibility notes}
+Use this optional section for additional protocols, proofs, sensitivity checks, and implementation details. The main paper should explain the contribution and its supporting evidence without requiring the reader to consult the appendix.
+
+For a real document study, specify the filing identifier, reporting period, source unit, labeling rules, and the version of any data or model used. Avoid author-identifying repository links in the review copy.
+\end{document}
