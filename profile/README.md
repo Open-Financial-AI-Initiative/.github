@@ -1,17 +1,25 @@
 # Open Financial AI Initiative
 
-We are starting an open research initiative around a practical question: **When should an AI system’s financial analysis be trusted enough to act on?**
+An independent, open research initiative for trustworthy AI in finance. Our question: **When is an AI-generated financial analysis reliable enough to act on?**
+
+[Submit a case or research question](https://github.com/Open-Financial-AI-Initiative/.github/issues/new/choose) · [Read the contributor guide](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/CONTRIBUTING.md)
 
 ## What we work on
 
-- **Traceable evidence.** Tie material claims to filings, reporting periods, and the exact figures behind them.
-- **Reproducible evaluation.** Build small public test cases for errors that matter, such as mixing reporting periods or treating a restated figure as if it were known earlier.
-- **Decisions under uncertainty.** Study when the available evidence supports a decision, when another check is worth doing, and when a person should review the case.
+| Research area | What we want to make testable |
+| --- | --- |
+| Traceable evidence | Can a reader locate the exact filing, period, and number behind a claim? |
+| Reproducible evaluation | Can someone else reproduce an error using public or synthetic data? |
+| Decisions under uncertainty | What evidence warrants action, another check, or human review? |
 
 ## How to take part
 
-A useful first contribution is one concrete case. Share a public filing, the claim an AI system got wrong or could not verify, and how someone else can check it. Researchers, students, developers, and finance practitioners are welcome to contribute.
+Start with one concrete case. For example, if a model compares revenue before and after a business spin-off, include both filings, identify the reporting scope of each figure, and show how using comparable figures changes the conclusion. A single well-documented case is enough.
 
-[Suggest a case or research question](https://github.com/Open-Financial-AI-Initiative/.github/issues/new). Please use public or synthetic data, and do not include credentials or confidential records.
+If you have a research question instead, propose the smallest experiment that could answer it. Researchers, students, developers, and finance practitioners are welcome. We use English as a shared working language and welcome source materials from any market or language with a short English summary.
 
-This initiative is for research and education. Its outputs are not investment advice.
+## How we review contributions
+
+We look for evidence another person can verify, a clear account of what changed, and honest reporting of negative or inconclusive results. Cite prior work, disclose material conflicts, and keep confidential or personal data out of public submissions.
+
+*This is an early-stage research community. Its outputs are for research and education, not investment advice.*
