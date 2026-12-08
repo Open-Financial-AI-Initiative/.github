@@ -4,9 +4,17 @@ An open community for people who study and build AI for finance.
 
 ## 1. Academic meetings
 
-We are organizing a recurring series of online research talks and workshops on AI and finance. Bring a paper, a work in progress, or a question for discussion. Our first date is not yet announced.
+### OFAI 2027 Research Symposium
 
-[Propose a talk or topic](https://github.com/Open-Financial-AI-Initiative/.github/issues/new/choose)
+The first Open Financial AI Initiative symposium will bring together researchers and practitioners working on AI and finance.
+
+| Milestone | Date |
+| --- | --- |
+| Submission deadline | **March 1, 2027** |
+| Acceptance notifications | **June 10, 2027** |
+| Symposium | **July 10, 2027** |
+
+**Submissions are not open yet.** We plan to use OpenReview, subject to venue approval. We will post the submission link, deadline time zone, and program details here when available.
 
 ## 2. Open-source projects
 
