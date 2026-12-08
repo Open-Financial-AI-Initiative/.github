@@ -24,7 +24,13 @@ The inaugural symposium of the independent Open Financial AI Initiative brings t
 
 **Peer review:** The symposium uses double-blind peer review. Authors must remove identifying information from manuscripts. Reviewer identities will not be disclosed to authors during review, and reviewers should not seek to identify authors.
 
-**Technical Program Committee:** Members review submissions in their areas of expertise. The expected load is two or three papers, adjusted for the number of submissions and each member’s availability. Input on review criteria and the program is optional. Invitations are in progress; individual participation does not imply institutional endorsement.
+#### Conference committees
+
+- **Organizing Committee:** Runs the symposium, including the call for papers, submission platform, schedule, online logistics, and correspondence.
+- **Academic Advisory Committee:** Advises on the symposium’s research scope, program, and academic standards. It does not evaluate individual submissions or make acceptance decisions.
+- **Peer Review Committee (Technical Program Committee, TPC):** Oversees double-blind peer review, manages conflicts of interest, and makes acceptance recommendations. TPC members and invited reviewers assess submissions in their areas of expertise. The expected load is two or three papers, adjusted for submission volume and availability.
+
+Committee recruitment is ongoing. Committee members participate in their individual capacity; their participation does not imply endorsement by their institutions.
 
 **Organizer:** Siqi Wang, founder of the Open Financial AI Initiative and organizer of the OFAI 2027 Research Symposium. For general conference questions, use the [OFAI GitHub issue tracker](https://github.com/Open-Financial-AI-Initiative/.github/issues). Do not post manuscripts, confidential review material, or personal information there.
 
