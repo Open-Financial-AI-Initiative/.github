@@ -1,27 +1,22 @@
 # Open Financial AI Initiative
 
-An independent, open research initiative for trustworthy AI in finance. Our question: **When is an AI-generated financial analysis reliable enough to act on?**
+We test whether AI can explain where its financial numbers came from and when those numbers are safe to compare.
 
-[Submit a case or research question](https://github.com/Open-Financial-AI-Initiative/.github/issues/new/choose) · [Read the contributor guide](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/CONTRIBUTING.md)
+**New here? [Try the 10-minute case](https://github.com/Open-Financial-AI-Initiative/.github/issues/1).** No installation, account with OFAI, or API key required.
 
-[Community charter and member levels](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/CHARTER.md) · [Engineering, Research, Standards and Community](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/WORKSTREAMS.md)
+[Report an evidence gap or propose a study](https://github.com/Open-Financial-AI-Initiative/.github/issues/new/choose) · [Contributor guide](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/CONTRIBUTING.md)
 
-## What we work on
+## What we do
 
-| Research area | What we want to make testable |
+| Group | What it does |
 | --- | --- |
-| Traceable evidence | Can a reader locate the exact filing, period, and number behind a claim? |
-| Reproducible evaluation | Can someone else reproduce an error using public or synthetic data? |
-| Decisions under uncertainty | What evidence warrants action, another check, or human review? |
+| Engineering | Builds small tools for checking financial evidence. |
+| Research | Measures what works, what fails, and when a system should ask for human review. |
+| Standards | Defines the information a financial claim needs so someone else can check it. |
+| Community | Helps new contributors run a check and share what they found. |
 
-## How to take part
+Our first case asks whether an AI system can compare revenue fairly after a company spins off a business. A useful contribution can be as small as spotting which two figures are comparable or explaining which piece of evidence is missing. Public sources from any market or language are welcome; please include a short English summary.
 
-Start with one concrete case. For example, if a model compares revenue before and after a business spin-off, include both filings, identify the reporting scope of each figure, and show how using comparable figures changes the conclusion. A single well-documented case is enough.
+[Community charter and member levels](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/CHARTER.md) · [Workstreams and pilot details](https://github.com/Open-Financial-AI-Initiative/.github/blob/main/WORKSTREAMS.md)
 
-If you have a research question instead, propose the smallest experiment that could answer it. Researchers, students, developers, and finance practitioners are welcome. We use English as a shared working language and welcome source materials from any market or language with a short English summary.
-
-## How we review contributions
-
-We look for evidence another person can verify, a clear account of what changed, and honest reporting of negative or inconclusive results. Cite prior work, disclose material conflicts, and keep confidential or personal data out of public submissions.
-
-*This is an early-stage research community. Its outputs are for research and education, not investment advice.*
+*OFAI is an early-stage research community. Its work is for research and education, not investment advice.*
