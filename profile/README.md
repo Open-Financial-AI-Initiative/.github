@@ -10,8 +10,6 @@ An open community for people who study and build AI for finance.
 
 The inaugural symposium of the independent Open Financial AI Initiative brings together researchers and practitioners working on AI and finance. It welcomes theoretical, empirical, and systems research.
 
-**Research scope:** Financial machine learning and asset pricing; financial language models, agents, and document analysis; credit, fraud, and systemic risk; AI for accounting, audit, compliance, and sustainability disclosures; and rigorous evaluation and reproducibility in financial AI.
-
 | Milestone | Date |
 | --- | --- |
 | Paper submission deadline | **March 2, 2027 at 00:00 (UTC+8)**, at the end of March 1 |
@@ -20,9 +18,24 @@ The inaugural symposium of the independent Open Financial AI Initiative brings t
 
 **Time zone:** UTC+8 (Beijing time). Detailed session times will be posted separately.
 
-**How to submit:** Submissions are not open. We have requested OpenReview hosting and will post the official submission link and opening date here once confirmed. Do not submit papers through GitHub.
-
 **Peer review:** The symposium uses double-blind peer review. Authors must remove identifying information from manuscripts. Reviewer identities will not be disclosed to authors during review, and reviewers should not seek to identify authors.
+
+#### Call for Papers
+
+OFAI 2027 invites original research at the intersection of AI and finance. We welcome theoretical, empirical, and systems papers, including benchmarks, datasets, and reproducibility studies with a clear research contribution.
+
+Topics include financial machine learning and asset pricing; financial language models, agents, and document analysis; credit, fraud, and systemic risk; AI for accounting, auditing, compliance, and sustainability disclosures; and methods for evaluating the reliability and reproducibility of financial AI.
+
+**Submission format**
+
+- Submit **one anonymized PDF in English**, with a **two-column main paper of at most 8 pages**. Figures, tables, footnotes, and any limitations discussion in the main paper count toward the limit. References and optional appendices follow the main paper in the same PDF and do not count toward the limit.
+- Use **US Letter paper, 10-point body text, and readable figures and tables**. The example provides a two-column layout. LaTeX is recommended; the final PDF is what will be reviewed.
+- Open with a title and abstract. The main paper should explain the problem, contribution, methods, and supporting evidence without relying on the appendix. For empirical work, identify the sources, evaluation split, comparisons, and limitations that affect interpretation.
+- For **double-blind review**, omit names, affiliations, acknowledgments, and identifying metadata or links. Cite your own published work in the third person.
+
+**Example manuscript:** [Download the example PDF](https://github.com/Open-Financial-AI-Initiative/.github/raw/refs/heads/main/OFAI2027-example.pdf) · [Download the editable LaTeX source](https://github.com/Open-Financial-AI-Initiative/.github/raw/refs/heads/main/OFAI2027-example.tex). The example is for formatting only; the results are synthetic.
+
+**Submission status:** Submissions are not open. OpenReview hosting has been requested, and the submission link and opening date will be posted here once confirmed. Do not submit manuscripts through GitHub.
 
 #### Conference committees
 
